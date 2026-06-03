@@ -1,0 +1,21 @@
+{
+  "courseName": "AI 활용 입문 과정",
+  "tagline": "처음이어도 괜찮아요. 스마트폰만 있으면 됩니다.",
+  "highlights": ["실습 위주 수업", "소그룹 최대 10명", "수료증 발급"],
+  "whyPoints": [
+    { "title": "쉬운 설명", "desc": "어려운 용어 없이 일상 언어로 설명해요." },
+    { "title": "바로 써보기", "desc": "배운 내용을 그 자리에서 실습해요." },
+    { "title": "계속 쓰는 도구", "desc": "수업 후에도 혼자 쓸 수 있도록 도와요." }
+  ],
+  "curriculum": [
+    { "n": 1, "title": "AI가 뭔지 알아보기", "desc": "ChatGPT 첫 대화 해보기" },
+    { "n": 2, "title": "내 말로 질문하기", "desc": "좋은 질문이 좋은 답을 만들어요" },
+    { "n": 3, "title": "일상에서 AI 쓰기", "desc": "요리 레시피·여행 계획·편지 쓰기" },
+    { "n": 4, "title": "AI의 한계 알기", "desc": "틀린 답 골라내는 법" },
+    { "n": 5, "title": "내 것으로 만들기", "desc": "발표 + 수료증 수여" }
+  ],
+  "instructor": { "name": "홍길동", "bio": "10년간 다양한 기관에서 디지털 교육을 진행해온 강사입니다." },
+  "classInfo": { "date": "2026년 7월 매주 화요일", "time": "오전 10시 ~ 12시", "location": "○○ 복지관 2층 컴퓨터실", "fee": "무료", "capacity": "선착순 10명" },
+  "applyUrl": "https://forms.gle/yourlink",
+  "contact": { "email": "your@email.com", "phone": "010-0000-0000" }
+}
